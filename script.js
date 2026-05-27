@@ -23,6 +23,6 @@ function calculate()
 
     catch
     {
-        display.value="ERROR";
+        display.value="ERROR";  
     }
 }
